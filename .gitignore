@@ -1,0 +1,10 @@
+env/
+.env
+my_folder/
+.history
+*.log
+.DS_Store
+*__pycache__*
+*egg*
+build
+.vscode
